@@ -12,7 +12,7 @@
 ## Produtos
 
 - **[Fynance App](https://fynanceapp.com)**: controle financeiro pessoal e empresarial, no celular e no computador.
-- **[Octoludo](https://octoludo.com)**: ludo online com até 8 amigos no mesmo tabuleiro, no navegador, no Android e no iPhone.
+- **[Octoludo](https://octoludo.com)**: ludo online com até 8 amigos no mesmo tabuleiro, no navegador e no Android.
 - **[KempDec Markdown](https://markdown.kempdec.com)**: editor de Markdown no navegador e no Windows.
 
 ## Código aberto
