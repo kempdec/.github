@@ -11,7 +11,8 @@
 
 ## Produtos
 
-- **[Fynance](https://fynanceapp.com)**: controle financeiro pessoal e empresarial.
+- **[Fynance App](https://fynanceapp.com)**: controle financeiro pessoal e empresarial, no celular e no computador.
+- **[Octoludo](https://octoludo.com)**: ludo online com até 8 amigos no mesmo tabuleiro, no navegador e no Android.
 - **[KempDec Markdown](https://markdown.kempdec.com)**: editor de Markdown no navegador e no Windows.
 
 ## Código aberto
@@ -22,4 +23,4 @@
 
 ## Contato
 
-[kempdec.com](https://kempdec.com) · [contato@kempdec.com](mailto:contato@kempdec.com)
+[kempdec.com](https://kempdec.com) · [contato@kempdec.com](mailto:contato@kempdec.com) · [X @kempdecbrasil](https://x.com/kempdecbrasil)
